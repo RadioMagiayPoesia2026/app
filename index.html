@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Radio Magia y Poesía</title>
+  <title>Radio Magia y Poesia</title>
   
   <meta name="theme-color" content="#090d16">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Magia y Poesía">
-  <link rel="apple-touch-icon" href="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=192&h=192&fit=crop">
+  <meta name="apple-mobile-web-app-title" content="Amistad">
+  <link rel="apple-touch-icon" href="https://i.postimg.cc/pLZ0DfC4/Logo.webp">
 
   <!-- Tailwind CSS & FontAwesome -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -17,7 +17,7 @@
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
 
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
@@ -71,16 +71,16 @@
     }
 
     h1 {
-      font-family: 'Cinzel', serif;
-      letter-spacing: 0.15em;
+      font-family: 'Orbitron', sans-serif;
+      letter-spacing: 0.1em;
     }
 
-    /* Título agrandado con potente efecto Neón */
+    /* Título con estilo neón futurista */
     .vibrant-neon-title {
-      background: linear-gradient(135deg, #05d9e8 0%, #39ff14 30%, #ffae00 70%, #ff2a6d 100%);
+      background: linear-gradient(135deg, #05d9e8 0%, #39ff14 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 0 12px rgba(5, 217, 232, 0.9)) drop-shadow(0 0 28px rgba(0, 0, 0, 0.9));
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.9)) drop-shadow(0 0 15px rgba(5, 217, 232, 0.6));
     }
 
     .neon-border {
@@ -96,25 +96,6 @@
     .animate-rgb-spin {
       animation: rgbSpin 5s linear infinite;
     }
-
-    /* Animación de las barras del ecualizador */
-    @keyframes eqAnim {
-      0%, 100% { height: 6px; }
-      50% { height: 26px; }
-    }
-
-    .eq-bar {
-      animation: eqAnim 0.7s ease-in-out infinite;
-    }
-
-    .delay-1 { animation-delay: 0.0s; }
-    .delay-2 { animation-delay: 0.1s; }
-    .delay-3 { animation-delay: 0.2s; }
-    .delay-4 { animation-delay: 0.3s; }
-    .delay-5 { animation-delay: 0.4s; }
-    .delay-6 { animation-delay: 0.5s; }
-    .delay-7 { animation-delay: 0.6s; }
-    .delay-8 { animation-delay: 0.7s; }
 
     .vinyl-spin {
       animation: spin 16s linear infinite;
@@ -148,30 +129,18 @@
     <span>Instalar App</span>
   </button>
 
-  <!-- Cabecera Moderna con Título Neón y Oyentes -->
+  <!-- Cabecera Moderna con Título Futurista -->
   <header class="text-center mt-10 sm:mt-6 z-10 w-full max-w-lg flex flex-col items-center">
-    <h1 class="text-3xl sm:text-4xl font-bold uppercase vibrant-neon-title mb-3">
-      Radio Magia y Poesía
+    <h1 class="text-2xl sm:text-3xl font-black uppercase vibrant-neon-title">
+      RADIO MAGIA Y POESIA
     </h1>
-    
-    <!-- Anuncio de canción actual -->
-    <div class="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-slate-950/80 neon-border shadow-2xl backdrop-blur-md mb-2.5">
-      <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
-      <span id="liveSongTitle" class="text-slate-100 text-xs sm:text-sm font-medium tracking-wide truncate max-w-[260px]">Sintonizando esencia...</span>
-    </div>
-
-    <!-- Oyentes Conectados -->
-    <div class="text-xs text-slate-200 tracking-wider font-light inline-flex items-center gap-2 bg-slate-950/80 px-4 py-1.5 rounded-full neon-border backdrop-blur-sm">
-      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-      <span>Oyentes: <strong id="listenersCount" class="font-medium text-pink-400">0</strong></span>
-    </div>
   </header>
 
-  <!-- Contenido Central: Vinilo, Play, Volumen y Ecualizador -->
+  <!-- Contenido Central: Vinilo, Anuncio de Canción, Oyentes, Play y Volumen -->
   <main class="w-full max-w-md my-auto flex flex-col items-center z-10 py-4">
     
     <!-- Contenedor exterior con borde LED RGB dinámico -->
-    <div class="relative w-64 h-64 sm:w-72 sm:h-72 rounded-full p-[4px] overflow-hidden shadow-[0_0_45px_rgba(0,0,0,0.8)] mb-6 flex items-center justify-center bg-slate-950/70 backdrop-blur-sm">
+    <div class="relative w-64 h-64 sm:w-72 sm:h-72 rounded-full p-[4px] overflow-hidden shadow-[0_0_45px_rgba(0,0,0,0.8)] mb-5 flex items-center justify-center bg-slate-950/70 backdrop-blur-sm">
       
       <!-- Capa de colores LED giratorios -->
       <div class="absolute inset-0 rounded-full overflow-hidden pointer-events-none">
@@ -198,6 +167,18 @@
       </div>
     </div>
 
+    <!-- Anuncio de canción actual -->
+    <div class="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-slate-950/80 neon-border shadow-2xl backdrop-blur-md mb-2.5">
+      <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+      <span id="liveSongTitle" class="text-slate-100 text-xs sm:text-sm font-medium tracking-wide truncate max-w-[260px]">Sintonizando esencia...</span>
+    </div>
+
+    <!-- Oyentes Conectados -->
+    <div class="text-xs text-slate-200 tracking-wider font-light inline-flex items-center gap-2 bg-slate-950/80 px-4 py-1.5 rounded-full neon-border backdrop-blur-sm mb-5">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+      <span>Oyentes: <strong id="listenersCount" class="font-medium text-pink-400">0</strong></span>
+    </div>
+
     <!-- Botón de Reproducción Moderno -->
     <div class="flex items-center justify-center mb-5">
       <button id="btnPlay" class="w-20 h-20 rounded-full bg-gradient-to-tr from-cyan-500 to-pink-500 hover:from-cyan-400 hover:to-pink-400 text-white text-2xl flex items-center justify-center shadow-[0_0_30px_rgba(5,217,232,0.5)] transform active:scale-95 transition duration-300 group">
@@ -205,28 +186,13 @@
       </button>
     </div>
 
-    <!-- Controles de Volumen y Ecualizador -->
+    <!-- Control de Volumen (Sin recuadro) -->
     <div class="w-full max-w-xs flex flex-col items-center gap-4 px-2">
-      
-      <!-- Barra de Volumen -->
-      <div class="flex items-center gap-3 w-full bg-slate-950/75 px-4 py-2 rounded-full backdrop-blur-md neon-border">
+      <div class="flex items-center gap-3 w-full px-2 py-2">
         <i id="volIcon" class="fa-solid fa-volume-high text-cyan-400 text-sm w-5 text-center"></i>
         <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="1" class="w-full h-1.5 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-cyan-400">
         <span id="volumeValue" class="text-xs text-slate-200 font-mono w-9 text-right">100%</span>
       </div>
-
-      <!-- Ecualizador Visual Animado -->
-      <div id="equalizer" class="flex items-end justify-center gap-1.5 h-8 paused-anim pt-1">
-        <span class="w-1.5 bg-cyan-400 rounded-full eq-bar delay-1"></span>
-        <span class="w-1.5 bg-blue-500 rounded-full eq-bar delay-2"></span>
-        <span class="w-1.5 bg-purple-500 rounded-full eq-bar delay-3"></span>
-        <span class="w-1.5 bg-pink-500 rounded-full eq-bar delay-4"></span>
-        <span class="w-1.5 bg-rose-500 rounded-full eq-bar delay-5"></span>
-        <span class="w-1.5 bg-orange-400 rounded-full eq-bar delay-6"></span>
-        <span class="w-1.5 bg-yellow-400 rounded-full eq-bar delay-7"></span>
-        <span class="w-1.5 bg-green-400 rounded-full eq-bar delay-8"></span>
-      </div>
-
     </div>
 
   </main>
@@ -240,11 +206,11 @@
       <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-cyan-500 to-pink-500 flex items-center justify-center mx-auto mb-3 text-white text-xl">
         <i class="fa-solid fa-mobile-screen-button"></i>
       </div>
-      <h3 class="text-lg font-semibold text-white mb-2">Instalar Radio Magia y Poesía</h3>
+      <h3 class="text-lg font-semibold text-white mb-2">Instalar Radio Magia y Poesia</h3>
       <p class="text-xs text-slate-300 leading-relaxed mb-4">
         Para instalar la app en tu dispositivo:<br><br>
-        • <strong>En iPhone (Safari):</strong> Toca el botón <strong>Compartir</strong> <i class="fa-solid fa-arrow-up-from-bracket text-cyan-400"></i> abajo y selecciona <strong>"Agregar a inicio"</strong>.<br><br>
-        • <strong>En Android / PC (Chrome):</strong> Abre el menú del navegador <i class="fa-solid fa-ellipsis-vertical text-cyan-400"></i> y toca <strong>"Instalar aplicación"</strong> o <strong>"Añadir a pantalla de inicio"</strong>.
+- <strong>En iPhone (Safari):</strong> Toca el botón <strong>Compartir</strong> <i class="fa-solid fa-arrow-up-from-bracket text-cyan-400"></i> abajo y selecciona <strong>"Agregar a inicio"</strong>.<br><br>
+- <strong>En Android / PC (Chrome):</strong> Abre el menú del navegador <i class="fa-solid fa-ellipsis-vertical text-cyan-400"></i> y toca <strong>"Instalar aplicación"</strong> o <strong>"Añadir a pantalla de inicio"</strong>.
       </p>
       <button id="btnModalOk" class="w-full py-2 rounded-full bg-gradient-to-r from-cyan-500 to-pink-500 text-white text-xs font-semibold uppercase tracking-wider">
         Entendido
@@ -252,9 +218,9 @@
     </div>
   </div>
 
-  <!-- Pie Moderno -->
-  <footer class="text-center text-[11px] text-slate-200 tracking-widest uppercase z-10 mb-2 bg-slate-950/75 px-4 py-1 rounded-full backdrop-blur-sm neon-border">
-    <span>RADIO MAGIA Y POESIA &nbsp;- @BaRT CORPORATION</span>
+  <!-- Pie Moderno sin recuadro -->
+  <footer class="text-center text-[11px] text-slate-200 tracking-widest uppercase z-10 mb-2 px-4 py-1">
+    <span>RADIO MAGIA Y POESIA  - @BaRT CORPORATION</span>
   </footer>
 
   <!-- Elemento de audio -->
@@ -265,7 +231,6 @@
     const btnPlay = document.getElementById('btnPlay');
     const playIcon = document.getElementById('playIcon');
     const vinylDisk = document.getElementById('vinylDisk');
-    const equalizer = document.getElementById('equalizer');
     const elementListeners = document.getElementById('listenersCount');
     const songCover = document.getElementById('songCover');
     const ambientCover = document.getElementById('ambientCover');
@@ -326,7 +291,6 @@
         isPlaying = true;
         playIcon.className = "fa-solid fa-pause group-hover:scale-110 transition-transform";
         vinylDisk.classList.remove('paused-anim');
-        equalizer.classList.remove('paused-anim');
 
         if ('mediaSession' in navigator) {
           navigator.mediaSession.playbackState = 'playing';
@@ -342,7 +306,6 @@
       isPlaying = false;
       playIcon.className = "fa-solid fa-play ml-1 group-hover:scale-110 transition-transform";
       vinylDisk.classList.add('paused-anim');
-      equalizer.classList.add('paused-anim');
       
       ambientCover.classList.remove('active-bg');
 
@@ -524,20 +487,20 @@
     }
 
     const manifestData = {
-      "name": "Radio Magia y Poesía",
-      "short_name": "Magia y Poesía",
+      "name": "Radio Magia y Poesia",
+      "short_name": "Radio Magia y Poesia",
       "start_url": "./",
       "display": "standalone",
       "background_color": "#090d16",
       "theme_color": "#090d16",
       "icons": [
         {
-          "src": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=192&h=192&fit=crop",
+          "src": "",
           "sizes": "192x192",
           "type": "image/jpeg"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=512&h=512&fit=crop",
+          "src": "",
           "sizes": "512x512",
           "type": "image/jpeg"
         }
